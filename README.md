@@ -72,7 +72,7 @@ python main.py --help
 # Behavior & outputs
 
 - JSON: always saved into data/ as cause_<complex>_<date>.json.
-- PDF: saved at the path you pass with --output. If pdf_generator.py is present, a clean PDF is produced.
+- PDF: saved at the path you pass with --output.
 
 - If the website indicates No Records for your selection/date, the program:
 - Saves an empty JSON (with meta),
